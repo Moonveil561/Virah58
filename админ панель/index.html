@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Панель управления — Автошкола «Вираж-58»</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <a class="sidebar-brand" href="../сайт/index.html">
+<img src="assets/virazh58-logo.png" alt="Вираж-58">
+      </a>
+
+      <div class="sidebar-label">Управление сайтом</div>
+      <nav class="sidebar-nav">
+        <button class="nav-item active" data-tab="dashboard"><span class="nav-icon">◈</span> Панель управления</button>
+        <button class="nav-item" data-tab="hero"><span class="nav-icon">⌂</span> Главная страница</button>
+        <button class="nav-item" data-tab="categories"><span class="nav-icon">A</span> Направления обучения</button>
+        <button class="nav-item" data-tab="prices"><span class="nav-icon">₽</span> Цены</button>
+        <button class="nav-item" data-tab="enrollment"><span class="nav-icon">▦</span> Набор в группы</button>
+        <button class="nav-item" data-tab="fleet"><span class="nav-icon">◉</span> Автопарк</button>
+        <button class="nav-item" data-tab="reviews"><span class="nav-icon">★</span> Отзывы</button>
+        <button class="nav-item" data-tab="docs"><span class="nav-icon">▤</span> Документы</button>
+        <button class="nav-item" data-tab="education"><span class="nav-icon">⚖</span> Сведения об организации</button>
+        <button class="nav-item" data-tab="contacts"><span class="nav-icon">☎</span> Контакты</button>
+        <button class="nav-item" data-tab="settings"><span class="nav-icon">⚙</span> Настройки сайта</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a class="sidebar-site-link" href="../сайт/index.html" target="_blank">Открыть публичный сайт ↗</a>
+        <div class="demo-badge">Демо-режим · без сохранения</div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <div class="admin-main">
+      <header class="topbar">
+        <div>
+          <div class="crumbs">Администрирование / <span id="crumbCurrent">Панель управления</span></div>
+          <h1 id="pageTitle">Панель управления</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="quick-pill">Последнее обновление: сегодня, 14:30</div>
+          <div class="user-chip">
+            <span class="user-avatar">А</span>
+            <span><b>Администратор</b><small>Вираж-58</small></span>
+          </div>
+        </div>
+      </header>
+
+      <!-- DASHBOARD -->
+      <section class="tab-panel active" id="tab-dashboard">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div><small>Направлений обучения</small><b>4</b><span>Категории A · B · C · D</span></div>
+            <div class="stat-icon red">A</div>
+          </div>
+          <div class="stat-card">
+            <div><small>Опубликовано документов</small><b>12</b><span>3 требуют обновления</span></div>
+            <div class="stat-icon dark">▤</div>
+          </div>
+          <div class="stat-card">
+            <div><small>Ближайшая дата набора</small><b>15.01.2026</b><span>Статус: набор открыт</span></div>
+            <div class="stat-icon red">▦</div>
+          </div>
+          <div class="stat-card">
+            <div><small>Последние изменения</small><b>6</b><span>За последние 7 дней</span></div>
+            <div class="stat-icon dark">↻</div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <small class="eyebrow-mini">БЫСТРЫЕ ДЕЙСТВИЯ</small>
+                <h2>Что обновить сейчас</h2>
+              </div>
+            </div>
+            <div class="quick-grid">
+              <button class="quick-card" data-jump="hero"><b>Главная страница</b><span>Заголовок, описание, фото</span><i>↗</i></button>
+              <button class="quick-card" data-jump="prices"><b>Стоимость обучения</b><span>Цены по категориям</span><i>↗</i></button>
+              <button class="quick-card" data-jump="enrollment"><b>Дата набора</b><span>Ближайший старт групп</span><i>↗</i></button>
+              <button class="quick-card" data-jump="fleet"><b>Автопарк</b><span>Фото и описания авто</span><i>↗</i></button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <small class="eyebrow-mini">ПОСЛЕДНИЕ ИЗМЕНЕНИЯ</small>
+                <h2>История обновлений</h2>
+              </div>
+            </div>
+            <ul class="activity-list">
+              <li><span class="dot red"></span><div><b>Обновлена дата набора</b><small>15.01.2026 · 2 часа назад</small></div></li>
+              <li><span class="dot"></span><div><b>Изменена цена категории B</b><small>Раздел «Цены» · вчера</small></div></li>
+              <li><span class="dot"></span><div><b>Добавлен отзыв ученика</b><small>Раздел «Отзывы» · 2 дня назад</small></div></li>
+              <li><span class="dot red"></span><div><b>Загружен новый документ</b><small>Сведения об организации · 3 дня назад</small></div></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <small class="eyebrow-mini">СТРУКТУРА САЙТА</small>
+              <h2>Разделы публичного сайта</h2>
+            </div>
+          </div>
+          <div class="site-map-grid">
+            <div class="site-map-item"><b>Первый экран</b><span>Заголовок, подзаголовок, фото</span><em>Активно</em></div>
+            <div class="site-map-item"><b>Направления A–D</b><span>4 карточки категорий</span><em>Активно</em></div>
+            <div class="site-map-item"><b>Автопарк</b><span>4 учебных автомобиля</span><em>Активно</em></div>
+            <div class="site-map-item"><b>Стоимость</b><span>Тёмный баннер + пояснение</span><em>Активно</em></div>
+            <div class="site-map-item"><b>Форма заявки</b><span>Имя, телефон, категория</span><em>Активно</em></div>
+            <div class="site-map-item"><b>Сведения об организации</b><span>10 подразделов</span><em>Активно</em></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HERO -->
+      <section class="tab-panel" id="tab-hero">
+        <div class="panel">
+          <div class="panel-head">
+            <div><small class="eyebrow-mini">ГЛАВНАЯ СТРАНИЦА</small><h2>Первый экран</h2></div>
+            <button class="btn-red">Сохранить изменения</button>
+          </div>
+          <div class="form-grid">
+            <label class="field"><span>Надзаголовок</span><input type="text" value="АВТОШКОЛА В ПЕНЗЕ"></label>
+            <label class="field"><span>Главный заголовок</span><input type="text" value="Ваш путь начинается с руля."></label>
+            <label class="field field-full"><span>Описание</span><textarea rows="3">Научим уверенно управлять автомобилем — от первых занятий до самостоятельных поездок.</textarea></label>
+            <label class="field"><span>Текст кнопки</span><input type="text" value="Оставить заявку"></label>
+            <label class="field"><span>Фотография hero</span><input type="text" value="assets/minibus.jpg"></label>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><div><small class="eyebrow-mini">ПРЕИМУЩЕСТВА</small><h2>Блок «О школе»</h2></div></div>
+          <div class="cards-3">
+            <div class="mini-card"><b>01 · Гибкий график</b><span>Время практических занятий согласовывается с инструктором.</span></div>
+            <div class="mini-card"><b>02 · Опытные преподаватели</b><span>Теоретическая и практическая подготовка.</span></div>
+            <div class="mini-card"><b>03 · Индивидуальный подход</b><span>Внимание к уровню подготовки каждого ученика.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORIES -->
+      <section class="tab-panel" id="tab-categories">
+        <div class="panel">
+          <div class="panel-head">
+            <div><small class="eyebrow-mini">НАПРАВЛЕНИЯ ОБУЧЕНИЯ</small><h2>Категории A, B, C, D</h2></div>
+            <button class="btn-red">+ Добавить категорию</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Категория</th><th>Название</th><th>Описание</th><th>Статус</th><th></th></tr></thead>
+              <tbody>
+                <tr><td><span class="cat-pill">A</span></td><td><b>Мотоциклы</b></td><td>Подготовка к управлению мототранспортом.</td><td><span class="status ok">Опубликовано</span></td><td class="row-actions"><button>Изменить</button><button class="danger">Удалить</button></td></tr>
+                <tr><td><span class="cat-pill">B</span></td><td><b>Легковые автомобили</b></td><td>Теория и практика для будущих водителей легковых автомобилей.</td><td><span class="status ok">Опубликовано</span></td><td class="row-actions"><button>Изменить</button><button class="danger">Удалить</button></td></tr>
+                <tr><td><span class="cat-pill">C</span></td><td><b>Грузовые автомобили</b></td><td>Обучение управлению грузовым транспортом.</td><td><span class="status ok">Опубликовано</span></td><td class="row-actions"><button>Изменить</button><button class="danger">Удалить</button></td></tr>
+                <tr><td><span class="cat-pill">D</span></td><td><b>Автобусы</b></td><td>Подготовка водителей пассажирского транспорта.</td><td><span class="status ok">Опубликовано</span></td><td class="row-actions"><button>Изменить</button><button class="danger">Удалить</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRICES -->
+      <section class="tab-panel" id="tab-prices">
+        <div class="panel">
+          <div class="panel-head">
+            <div><small class="eyebrow-mini">СТОИМОСТЬ</small><h2>Цены по категориям</h2></div>
+            <button class="btn-red">+ Добавить категорию</button>
+          </div>
+          <div class="price-admin-grid">
+            <div class="price-admin-card"><span class="cat-pill">A</span><b>Мотоциклы</b><label class="field"><span>Стоимость</span><input type="text" value="Уточняется"></label></div>
+            <div class="price-admin-card featured"><span class="cat-pill">B</span><b>Легковые автомобили</b><label class="field"><span>Стоимость</span><input type="text" value="Уточняется"></label></div>
+            <div class="price-admin-card"><span class="cat-pill">C</span><b>Грузовые автомобили</b><label class="field"><span>Стоимость</span><input type="text" value="Уточняется"></label></div>
+            <div class="price-admin-card"><span class="cat-pill">D</span><b>Автобусы</b><label class="field"><span>Стоимость</span><input type="text" value="Уточняется"></label></div>
+          </div>
+          <p class="hint">Демо: значения можно менять визуально, сохранение на сервер не выполняется.</p>
+        </div>
+      </section>
+
+      <!-- ENROLLMENT -->
+      <section class="tab-panel" id="tab-enrollment">
+        <div class="panel">
+          <div class="panel-head">
+            <div><small class="eyebrow-mini">НАБОР</small><h2>Ближайший набор в группы</h2></div>
+            <button class="btn-red">Обновить дату</button>
+          </div>
+          <div class="form-grid">
+            <label class="field"><span>Дата начала обучения</span><input type="date" value="2026-01-15"></label>
+            <label class="field"><span>Статус набора</span>
+              <select><option>Набор открыт</option><option>Мест ограничено</option><option>Набор закрыт</option></select>
+            </label>
+            <label class="field field-full"><span>Текст уведомления</span><input type="text" value="Количество мест ограничено — успейте записаться"></label>
+          </div>
+        </div>
+      </section>
+
+      <!-- FLEET -->
+      <section class="tab-panel" id="tab-fleet">
+        <div class="panel">
+          <div class="panel-head">
+            <div><small class="eyebrow-mini">АВТОПАРК</small><h2>Учебные автомобили</h2></div>
+            <button class="btn-red">+ Добавить автомобиль</button>
+          </div>
+          <div class="fleet-admin-grid">
+            <div class="fleet-admin-card"><div class="thumb">◉</div><b>Легковой автомобиль</b><span>assets/renault-stepway.jpg</span><button class="btn-ghost">Изменить</button></div>
+            <div class="fleet-admin-card"><div class="thumb">◉</div><b>Учебный автомобиль</b><span>assets/sedan-1.jpg</span><button class="btn-ghost">Изменить</button></div>
+            <div class="fleet-admin-card"><div class="thumb">◉</div><b>Учебный автомобиль</b><span>assets/sedan-2.jpg</span><button class="btn-ghost">Изменить</button></div>
+            <div class="fleet-admin-card"><div class="thumb">◉</div><b>Транспорт для практики</b><span>assets/gazelle-front.jpg</span><button class="btn-ghost">Изменить</button></div>
+          </div>
+          <p class="hint">Перед публикацией замените демонстрационные фото на оригиналы от автошколы и подтвердите состав автопарка.</p>
+        </div>
+      </section>
+
+      <!-- REVIEWS -->
+      <section class="tab-panel" id="tab-reviews">
+        <div class="panel">
+          <div class="panel-head">
+            <div><small class="eyebrow-mini">ОТЗЫВЫ</small><h2>Отзывы учеников</h2></div>
+            <button class="btn-red">+ Добавить отзыв</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Автор</th><th>Текст отзыва</th><th>Оценка</th><th>Статус</th><th></th></tr></thead>
+              <tbody>
+                <tr><td><b>Анна К.</b></td><td>Отдельно хочется поблагодарить инструктора...</td><td>★★★★★</td><td><span class="status ok">Опубликован</span></td><td class="row-actions"><button>Изменить</button><button class="danger">Удалить</button></td></tr>
+                <tr><td><b>Дмитрий С.</b></td><td>Качественное преподавание теории, удобный график...</td><td>★★★★★</td><td><span class="status ok">Опубликован</span></td><td class="row-actions"><button>Изменить</button><button class="danger">Удалить</button></td></tr>
+                <tr><td><b>Елена В.</b></td><td>Доброжелательная атмосфера и доступное объяснение...</td><td>★★★★☆</td><td><span class="status draft">На модерации</span></td><td class="row-actions"><button>Изменить</button><button class="danger">Удалить</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOCS -->
+      <section class="tab-panel" id="tab-docs">
+        <div class="panel">
+          <div class="panel-head">
+            <div><small class="eyebrow-mini">ДОКУМЕНТЫ</small><h2>Опубликованные файлы</h2></div>
+            <button class="btn-red">+ Загрузить документ</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Название</th><th>Дата публикации</th><th>Раздел</th><th>Статус</th><th></th></tr></thead>
+              <tbody>
+                <tr><td><b>Лицензия на образовательную деятельность</b></td><td>10.01.2024</td><td>Документы</td><td><span class="status ok">Опубликован</span></td><td class="row-actions"><button>Заменить</button><button class="danger">Удалить</button></td></tr>
+                <tr><td><b>Программа обучения категории B</b></td><td>15.03.2024</td><td>Образование</td><td><span class="status ok">Опубликован</span></td><td class="row-actions"><button>Заменить</button><button class="danger">Удалить</button></td></tr>
+                <tr><td><b>Устав организации</b></td><td>01.02.2024</td><td>Основные сведения</td><td><span class="status ok">Опубликован</span></td><td class="row-actions"><button>Заменить</button><button class="danger">Удалить</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="tab-panel" id="tab-education">
+        <div class="panel">
+          <div class="panel-head">
+            <div><small class="eyebrow-mini">ОФИЦИАЛЬНЫЕ СВЕДЕНИЯ</small><h2>Сведения об образовательной организации</h2></div>
+          </div>
+          <div class="edu-admin-grid">
+            <button class="edu-item active">Основные сведения</button>
+            <button class="edu-item">Структура и органы управления</button>
+            <button class="edu-item">Документы</button>
+            <button class="edu-item">Образование</button>
+            <button class="edu-item">Руководство</button>
+            <button class="edu-item">Педагогический состав</button>
+            <button class="edu-item">Материально-техническое обеспечение</button>
+            <button class="edu-item">Платные образовательные услуги</button>
+            <button class="edu-item">Финансово-хозяйственная деятельность</button>
+            <button class="edu-item">Доступная среда</button>
+            <button class="edu-item">Международное сотрудничество</button>
+          </div>
+          <div class="edu-editor">
+            <label class="field"><span>Заголовок подраздела</span><input type="text" value="Основные сведения"></label>
+            <label class="field"><span>Текст / таблица сведений</span><textarea rows="5"></textarea></label>
+            <button class="btn-red">Сохранить подраздел</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTS -->
+      <section class="tab-panel" id="tab-contacts">
+        <div class="panel">
+          <div class="panel-head">
+            <div><small class="eyebrow-mini">КОНТАКТЫ</small><h2>Контактная информация</h2></div>
+            <button class="btn-red">Сохранить</button>
+          </div>
+          <div class="form-grid">
+            <label class="field"><span>Телефон</span><input type="text" value="8 (8412) 536-111"></label>
+            <label class="field"><span>Email</span><input type="text" value="avtoshkolavirazh58@mail.ru"></label>
+            <label class="field field-full"><span>Адрес</span><input type="text" value="г. Пенза, ул. Луначарского, 51, оф. 52"></label>
+            <label class="field"><span>Режим работы</span><input type="text" value="ПН–ПТ: 10:00–18:30"></label>
+            <label class="field"><span>Обед / выходные</span><input type="text" value="Обед 13:00–14:00 · СБ–ВС выходные"></label>
+            <label class="field field-full"><span>Ссылка MAX / мессенджер</span><input type="text" value="Укажите ссылку на канал MAX"></label>
+          </div>
+        </div>
+      </section>
+
+      <!-- SETTINGS -->
+      <section class="tab-panel" id="tab-settings">
+        <div class="panel">
+          <div class="panel-head">
+            <div><small class="eyebrow-mini">НАСТРОЙКИ САЙТА</small><h2>SEO и cookie-уведомление</h2></div>
+            <button class="btn-red">Сохранить настройки</button>
+          </div>
+          <div class="form-grid">
+            <label class="field field-full"><span>SEO-заголовок</span><input type="text" value="Автошкола «Вираж-58» — время сесть за руль"></label>
+            <label class="field field-full"><span>SEO-описание</span><textarea rows="2">Автошкола «Вираж-58» в Пензе. Обучение вождению категорий A, B, C и D.</textarea></label>
+            <label class="field field-full"><span>Текст cookie-уведомления</span><textarea rows="2">Мы используем cookie для корректной работы сайта. Продолжая пользоваться сайтом, вы соглашаетесь с их использованием.</textarea></label>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const tabs = document.querySelectorAll('.nav-item');
+    const panels = document.querySelectorAll('.tab-panel');
+    const title = document.getElementById('pageTitle');
+    const crumb = document.getElementById('crumbCurrent');
+
+    function openTab(id, label){
+      panels.forEach(p=>p.classList.toggle('active', p.id === 'tab-'+id));
+      tabs.forEach(b=>b.classList.toggle('active', b.dataset.tab === id));
+      if(label){ title.textContent = label; crumb.textContent = label; }
+    }
+
+    tabs.forEach(btn=>{
+      btn.addEventListener('click', ()=>openTab(btn.dataset.tab, btn.textContent.trim().replace(/^[^\wА-Яа-я]+/, '')));
+    });
+
+    document.querySelectorAll('[data-jump]').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const target = document.querySelector(`.nav-item[data-tab="${btn.dataset.jump}"]`);
+        if(target) target.click();
+      });
+    });
+
+    document.querySelectorAll('.edu-item').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        document.querySelectorAll('.edu-item').forEach(b=>b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
